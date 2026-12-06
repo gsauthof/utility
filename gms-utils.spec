@@ -38,6 +38,7 @@ BuildRequires:   libcurl-devel
 
 %if %{__isa_bits} == 64
 BuildRequires: glibc-devel(%{__isa_name}-32)
+BuildRequires: libatomic(%{__isa_name}-32)
 %endif
 
 # for check-cert
