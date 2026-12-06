@@ -12,7 +12,7 @@
 %endif
 
 Name:       gms-utils
-Version:    0.6.9
+Version:    0.7.0
 Release:    1%{?dist}
 Summary:    Collection of command line utilities
 URL:        https://github.com/gsauthof/utility
@@ -43,10 +43,6 @@ BuildRequires: glibc-devel(%{__isa_name}-32)
 # for check-cert
 Requires: gnutls-utils
 Requires: python3-dns
-# for matrixto
-Requires: python3-matrix-nio
-# workaround missing matrix-nio depedency: https://bugzilla.redhat.com/show_bug.cgi?id=1925689
-Requires: python3-crypto
 # for user_installed
 Requires: python3-dnf
 
@@ -99,7 +95,6 @@ mv %{buildroot}/usr/bin/unrpm %{buildroot}/usr/local/bin/
 /usr/bin/lockf
 /usr/bin/lsata
 /usr/bin/macgen
-/usr/bin/matrixto
 /usr/bin/oldprocs
 /usr/bin/pargs
 /usr/bin/pdfmerge
