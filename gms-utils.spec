@@ -21,6 +21,7 @@ Source:     https://example.org/gms-utils.tar.gz
 
 BuildRequires:   cmake
 BuildRequires:   gcc-c++
+BuildRequires:   libatomic
 
 # Required by the check target
 BuildRequires:   python3-pytest
