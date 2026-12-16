@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/gsauthof/utility.svg?branch=master)](https://travis-ci.org/gsauthof/utility)
+[![No LLMs](https://img.shields.io/badge/No-LLMs-A5A502.svg)][neverslop]
 
 This repository contains a collection of command line utilities.
 
@@ -1336,6 +1336,13 @@ or
 
 [GPLv3+][gpl]
 
+
+## Repository Remote Location
+
+The main remote location of this repository is:
+https://codeberg.org/gms/utility
+
+
 [1]: http://unix.stackexchange.com/questions/22044/correct-locking-in-shell-scripts
 [bsd-lockf]: https://www.freebsd.org/cgi/man.cgi?query=lockf
 [gpl]: https://www.gnu.org/licenses/gpl.html
@@ -1369,3 +1376,4 @@ or
 [endian]: https://en.wikipedia.org/wiki/Endianness
 [solpargs]: https://www.freebsd.org/cgi/man.cgi?query=pargs&apropos=0&sektion=0&manpath=SunOS+5.10&arch=default&format=html
 [hcio]: https://healthchecks.io
+[neverslop]: https://gracefulliberty.com/llms/
